@@ -1,0 +1,133 @@
+/* WordPress button styles would otherwise override the hidden attribute. */
+.glaciate [hidden] {
+	display: none !important;
+}
+
+.glaciate .glaciate-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin: 16px 0;
+	max-width: 760px;
+	padding: 16px 24px;
+}
+
+.glaciate .glaciate-choice {
+	display: block;
+	margin: 12px 0 4px;
+}
+
+.glaciate .glaciate-choice span {
+	color: #646970;
+	display: block;
+	margin-inline-start: 24px;
+}
+
+.glaciate .glaciate-indent {
+	margin-inline-start: 24px;
+}
+
+.glaciate .button.hero {
+	margin-top: 16px;
+}
+
+.glaciate .glaciate-state {
+	align-items: center;
+	display: flex;
+	font-size: 15px;
+	gap: 8px;
+}
+
+.glaciate-dot {
+	background: #8c8f94;
+	border-radius: 50%;
+	display: inline-block;
+	height: 10px;
+	width: 10px;
+}
+
+.glaciate-dot-up-to-date { background: #00a32a; }
+.glaciate-dot-pending { background: #dba617; }
+.glaciate-dot-building { background: #2271b1; }
+.glaciate-dot-failed { background: #d63638; }
+
+.glaciate .glaciate-progress progress {
+	max-width: 420px;
+	width: 100%;
+}
+
+.glaciate .glaciate-actions .button[aria-disabled="true"] {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.glaciate .glaciate-facts {
+	display: grid;
+	gap: 6px 16px;
+	grid-template-columns: max-content 1fr;
+}
+
+.glaciate .glaciate-facts dt {
+	color: #646970;
+}
+
+.glaciate .glaciate-facts dd {
+	margin: 0;
+}
+
+.glaciate .glaciate-history {
+	max-width: 1100px;
+}
+
+.glaciate .glaciate-changes,
+.glaciate .glaciate-changeset-urls {
+	list-style: disc;
+	margin: 0 0 1em 1.5em;
+}
+
+.glaciate .glaciate-changeset-urls {
+	overflow-wrap: anywhere;
+}
+
+.glaciate .glaciate-log {
+	max-height: 320px;
+	max-width: 640px;
+	overflow: auto;
+	white-space: pre-wrap;
+}
+
+.glaciate .glaciate-error {
+	color: #d63638;
+}
+
+/* Settings: one deploy target's fields, nested inside the "Where to publish" table. */
+.glaciate-settings .glaciate-target-fields {
+	margin-top: 0;
+}
+
+.glaciate-settings .glaciate-target-fields th {
+	padding-inline-start: 0;
+	width: 180px;
+}
+
+.glaciate-settings .glaciate-required {
+	color: #646970;
+	font-weight: 400;
+}
+
+.glaciate-settings .glaciate-check-result.is-ok {
+	color: #00a32a;
+}
+
+.glaciate-settings .glaciate-check-result.is-error {
+	color: #d63638;
+}
+
+.glaciate-settings [hidden] {
+	display: none !important;
+}
+
+.glaciate-settings .glaciate-day {
+	display: inline-block;
+	margin-inline-end: 12px;
+}
